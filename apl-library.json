@@ -1,20 +1,20 @@
 {
-  "name": "pylnk3",
-  "package": "pylnk3",
-  "version": "1.0.0",
-  "title": "مكتبة pylnk3 — مكتبة pylnk3 للغة APL للغة APL",
-  "description": "مكتبة pylnk3 للغة APL. كلمات عربية للغة APL تلف حزمة pylnk3.",
-  "entry": "pylnk3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylnk3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylnk3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylnk3"
+ "name": "pylnk3",
+ "package": "pylnk3",
+ "version": "1.0.0",
+ "title": "مكتبة pylnk3 للغة APL",
+ "description": "مكتبة pylnk3 للغة APL. كلمات عربية للغة APL تلف حزمة pylnk3.",
+ "entry": "pylnk3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylnk3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylnk3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylnk3"
 }
